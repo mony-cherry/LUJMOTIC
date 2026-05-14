@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LUJMOTIC</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <nav>
+        <a href="#">Hombre</a>
+        <a href="#">Mujer</a>
+        <a href="#">Nuevos</a>
+        <a href="#">Ofertas</a>
+        <a href="#nosotros">Nosotros</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button id="loginBtn" class="btn-premium">Iniciar sesión</button>
+
+        <!-- CARRITO -->
+        <div id="cartIcon" class="cart">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M6 7H18L17 20H7L6 7Z" stroke="#d4af37" stroke-width="1.5"/>
+                <path d="M9 7V5a3 3 0 0 1 6 0v2" stroke="#d4af37" stroke-width="1.5"/>
+            </svg>
+            <span id="cart-count">0</span>
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-buttons">
+        <a href="#seccion-hombre" class="btn-premium">Comprar Hombre</a>
+        <a href="#seccion-mujer" class="btn-premium">Comprar Mujer</a>
+    </div>
+</section>
+
+<section class="productos">
+
+    <button class="btn-premium" onclick="showSizeGuide()" style="margin-bottom: 40px;">
+    Ver tabla de tallas
+</button>
+
+    <div id="seccion-hombre" style="padding-top: 80px;">
+        <h2 class="category-title">Colección Caballero</h2>
+        <div class="grid">
+            <div class="producto-card">
+                <div class="img-container">
+                    <img src="/images/productos/chaqueta.png" alt="Chaqueta Suede">
+                </div>
+                <div class="product-info">
+                    <h3>Chaqueta Suede</h3>
+                    <p>$289.900</p>
+                    <div class="product-info">
+   
+    <select class="product-size">
+        <option value="">Talla</option>
+        <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+        <option value="XL">XL</option>
+    </select>
+
+    <select class="product-color">
+        <option value="">Color</option>
+        <option value="Negro">Negro</option>
+        <option value="Beige">Beige</option>
+        <option value="Blanco">Blanco</option>
+    </select>
+
+   <button class="btn-premium" onclick="addToCartWithOptions(this, 'Polo Knit', 245000, event)">Agregar</button>
+
+</div>
+
+                    <button class="btn-premium" onclick="addToCart('Chaqueta Suede', 289900, event)">Agregar</button>
+                </div>
+            </div>
+            <div class="producto-card">
+                <div class="img-container">
+                    <img src="/images/productos/857994Y1M111066_A.png" alt="Abrigo Soho Formal">
+
+                </div>
+                <div class="product-info">
+                    <h3>Abrigo "Soho" Formal</h3>
+                    <p>$319.900</p>
+                    <div class="product-info">
+   
+    <select class="product-size">
+        <option value="">Talla</option>
+        <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+        <option value="XL">XL</option>
+    </select>
+
+    <select class="product-color">
+        <option value="">Color</option>
+        <option value="Negro">Negro</option>
+        <option value="Beige">Beige</option>
+        <option value="Blanco">Blanco</option>
+    </select>
+
+    <button class="btn-premium" onclick="addToCart('Polo Knit', 245000, event)">Agregar</button>
+</div>
+
+                    <button class="btn-premium" onclick="addToCart('Abrigo Formal', 319900, event)">Agregar</button>
+                </div>
+            </div>
+            <div class="producto-card">
+                <div class="img-container">
+                    <img src="/images/productos/859775Y2N332849_A.png" alt="Camisa Polo Club Lino">
+
+                </div>
+                <div class="product-info">
+                    <h3>Camisa Polo Club Lino</h3>
+                    <p>$222.000</p>
+                    <div class="product-info">
+    
+
+    <select class="product-size">
+        <option value="">Talla</option>
+        <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+        <option value="XL">XL</option>
+    </select>
+
+    <select class="product-color">
+        <option value="">Color</option>
+        <option value="Negro">Negro</option>
+        <option value="Beige">Beige</option>
+        <option value="Blanco">Blanco</option>
+    </select>
+
+    <button class="btn-premium" onclick="addToCart('Polo Knit', 245000, event)">Agregar</button>
+</div>
+
+                    <button class="btn-premium" onclick="addToCart('Camisa Polo Club Lino', 222000, event)">Agregar</button>
+                </div>
+            </div>
+            <div class="producto-card">
+                <div class="img-container">
+                    <img src="/images/productos/Medium-804159Y76QM1000_A.png" alt="Bomber de Punto">
+
+                </div>
+                <div class="product-info">
+                    <h3>Bomber de Punto</h3>
+                    <p>$355.000</p>
+                    <div class="product-info">
+  
+    <select class="product-size">
+        <option value="">Talla</option>
+        <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+        <option value="XL">XL</option>
+    </select>
+
+    <select class="product-color">
+        <option value="">Color</option>
+        <option value="Negro">Negro</option>
+        <option value="Beige">Beige</option>
+        <option value="Blanco">Blanco</option>
+    </select>
+
+    <button class="btn-premium" onclick="addToCart('Polo Knit', 245000, event)">Agregar</button>
+</div>
+
+                    <button class="btn-premium" onclick="addToCart('Bomber de Punto', 355000, event)">Agregar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="seccion-mujer" style="padding-top: 80px; margin-bottom: 80px;">
+        <h2 class="category-title">Línea Dama</h2>
+        <div class="grid">
+            <div class="producto-card">
+                <div class="img-container">
+                    <img src="/images/productos/camisaa.png" alt="Polo Knit">
+
+                </div>
+                <div class="product-info">
+                    <h3>Polo Knit</h3>
+                    <p>$245.000</p>
+                    <div class="product-info">
+   
+    <select class="product-size">
+        <option value="">Talla</option>
+        <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+        <option value="XL">XL</option>
+    </select>
+
+    <select class="product-color">
+        <option value="">Color</option>
+        <option value="Negro">Negro</option>
+        <option value="Beige">Beige</option>
+        <option value="Blanco">Blanco</option>
+    </select>
+
+    <button class="btn-premium" onclick="addToCart('Polo Knit', 245000, event)">Agregar</button>
+</div>
+
+                    <button class="btn-premium" onclick="addToCart('Polo Knit', 245000, event)">Agregar</button>
+                </div>
+            </div>
+            <div class="producto-card">
+                <div class="img-container">
+                    <img src="/images/productos/cq5dam.web.hebebed.800.800.png" alt="Vestido Sahara Safari">
+
+                </div>
+                <div class="product-info">
+                    <h3>Vestido "Sahara" Safari</h3>
+                    <p>$390.000</p>
+                    <div class="product-info">
+   
+
+    <select class="product-size">
+        <option value="">Talla</option>
+        <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+        <option value="XL">XL</option>
+    </select>
+
+    <select class="product-color">
+        <option value="">Color</option>
+        <option value="Negro">Negro</option>
+        <option value="Beige">Beige</option>
+        <option value="Blanco">Blanco</option>
+    </select>
+
+    <button class="btn-premium" onclick="addToCart('Polo Knit', 245000, event)">Agregar</button>
+</div>
+
+                    <button class="btn-premium" onclick="addToCart('Vestido Safari', 390000, event)">Agregar</button>
+                </div>
+            </div>
+            <div class="producto-card">
+                <div class="img-container">
+                    <img src="/images/productos/cq5dam.web.hebebed.800.800 (1).png" alt="Blazer Manhattan">
+
+
+                </div>
+                <div class="product-info">
+                    <h3>Blazer Manhattan</h3>
+                    <p>$495.000</p>
+                    <div class="product-info">
+   
+
+    <select class="product-size">
+        <option value="">Talla</option>
+        <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+        <option value="XL">XL</option>
+    </select>
+
+    <select class="product-color">
+        <option value="">Color</option>
+        <option value="Negro">Negro</option>
+        <option value="Beige">Beige</option>
+        <option value="Blanco">Blanco</option>
+    </select>
+
+    <button class="btn-premium" onclick="addToCart('Polo Knit', 245000, event)">Agregar</button>
+</div>
+
+                    <button class="btn-premium" onclick="addToCart('Blazer Manhattan', 495000, event)">Agregar</button>
+                </div>
+            </div>
+            <div class="producto-card">
+                <div class="img-container">
+                  <img src="/images/productos/cq5dam.web.hebebed.800.800 (2).png" alt="Chaqueta Wine Leather">
+
+
+
+                </div>
+                <div class="product-info">
+                    <h3>Chaqueta Wine Leather</h3>
+                    <p>$295.000</p>
+                    <div class="product-info">
+    
+    <select class="product-size">
+        <option value="">Talla</option>
+        <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+        <option value="XL">XL</option>
+    </select>
+
+    <select class="product-color">
+        <option value="">Color</option>
+        <option value="Negro">Negro</option>
+        <option value="Beige">Beige</option>
+        <option value="Blanco">Blanco</option>
+    </select>
+
+    <button class="btn-premium" onclick="addToCart('Polo Knit', 245000, event)">Agregar</button>
+</div>
+
+                    <button class="btn-premium" onclick="addToCart('Chaqueta Wine Leather', 295000, event)">Agregar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="nosotros" class="nosotros-section">
+    <div class="container">
+        <h2 class="section-title-gold">NOSOTROS</h2>
+        <p class="tagline">CONFIANZA DIGITAL, ESTILO SIN LÍMITES</p>
+        
+        <div class="nosotros-grid">
+            <div class="nosotros-card">
+                <div class="icon-gold">🎯</div>
+                <h3>Misión</h3>
+                <p>Brindar una experiencia de compra digital elegante, rápida y segura en moda masculina y femenina.</p>
+            </div>
+
+            <div class="nosotros-card">
+                <div class="icon-gold">👁️</div>
+                <h3>Visión</h3>
+                <p>Convertirse en una marca digital reconocida por su diseño, innovacion tecnológica y confianza del cliente.</p>
+            </div>
+
+            <div class="nosotros-card">
+                <div class="icon-gold">💎</div>
+                <h3>Valores</h3>
+                <ul>
+                    <li>Innovación</li>
+                    <li>Calidad</li>
+                    <li>Transparencia</li>
+                    <li>Seguridad</li>
+                    <li>Compromiso</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="sizeGuideModal" class="modal">
+    <div class="auth-card">
+        <h2 class="section-title">Tabla de tallas</h2>
+
+        <table style="width:100%; color:white; border-collapse: collapse; margin-top:20px;">
+            <tr>
+                <th style="border-bottom:1px solid #d4af37; padding:10px;">Talla</th>
+                <th style="border-bottom:1px solid #d4af37; padding:10px;">Pecho</th>
+                <th style="border-bottom:1px solid #d4af37; padding:10px;">Cintura</th>
+            </tr>
+            <tr>
+                <td style="padding:10px;">S</td>
+                <td style="padding:10px;">86-94 cm</td>
+                <td style="padding:10px;">70-78 cm</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;">M</td>
+                <td style="padding:10px;">94-102 cm</td>
+                <td style="padding:10px;">78-86 cm</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;">L</td>
+                <td style="padding:10px;">102-110 cm</td>
+                <td style="padding:10px;">86-94 cm</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;">XL</td>
+                <td style="padding:10px;">110-118 cm</td>
+                <td style="padding:10px;">94-102 cm</td>
+            </tr>
+        </table>
+
+        <button class="btn-premium" onclick="closeSizeGuide()" style="margin-top:25px;">
+            Cerrar
+        </button>
+    </div>
+</div>
+
+
+<!-- MODAL -->
+<div id="loginModal" class="modal">
+
+    <!-- LOGIN -->
+    <div id="loginView" class="auth-card">
+        <img src="/images/Lujmotic_PNG.png" class="main-logo">
+
+        <button class="btn-google">
+            <img src="/images/google-logo.webp">
+            Continuar con Google
+        </button>
+
+        <div class="divider"><span>o usa tu correo</span></div>
+
+        <div class="input-field">
+            <label>Email</label>
+            <input id="login-email" type="email" placeholder="tu@email.com">
+        </div>
+
+        <div class="input-field">
+            <label>Contraseña</label>
+            <input id="login-password" type="password" placeholder="••••••••">
+        </div>
+
+        <button class="btn-premium" onclick="loginUser()">INICIAR SESIÓN</button>
+        <div class="form-footer">
+            <p>¿No tienes una cuenta?
+                <a href="#" class="gold-link" onclick="showRegister()">Regístrate</a>
+            </p>
+            <a href="#" class="forgot" onclick="showForgot()">¿Olvidaste tu contraseña?</a>
+        </div>
+    </div>
+
+    <!-- REGISTER -->
+    <div id="registerView" class="auth-card" style="display:none;">
+        <img src="/images/Lujmotic_PNG.png" class="main-logo">
+
+        <button class="btn-google">
+            <img src="/images/google-logo.webp">
+            Registrarse con Google
+        </button>
+
+        <div class="divider"><span>o completa tus datos</span></div>
+
+        <div class="input-field">
+            <label>Nombre</label>
+            <input id="register-name" type="text" placeholder="Ej. Juan Pérez" required>
+                </div>
+
+        <div class="input-field">
+            <label>Correo Electrónico</label>
+            <input id="register-email" type="email" placeholder="tu@email.com" required>
+        </div>
+
+        <div class="input-field">
+            <label>Contraseña</label>
+            <input id="register-password" type="password" placeholder="••••••••" required>
+
+        </div>
+
+        <button class="btn-premium" onclick="registerUser()">CREAR CUENTA</button>
+
+
+        <div class="form-footer">
+            <p>¿Ya tienes cuenta?
+                <a href="#" class="gold-link" onclick="showLogin()">Inicia sesión</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- FORGOT -->
+    <div id="forgotView" class="auth-card" style="display:none;">
+        <img src="/images/Lujmotic_PNG.png" class="main-logo">
+
+        <h2 class="section-title">¿Olvidaste tu contraseña?</h2>
+        <p class="tagline">Introduce tu correo y te enviaremos las instrucciones para restablecerla.</p>
+
+        <div class="input-field">
+            <label>Correo Electrónico</label>
+            <input id="forgot-email" type="email" placeholder="tu@email.com" required>
+
+        </div>
+
+       <button class="btn-premium" onclick="recoverPassword()">ENVIAR</button>
+
+<div id="recover-msg" style="margin-top: 20px;"></div>
+
+        <div class="form-footer">
+            <a href="#" class="gold-link" onclick="showLogin()">Volver</a>
+        </div>
+    </div>
+
+</div>
+
+<section id="rolePanel" style="display:none; padding: 50px; background:#0a0a0a; text-align:center;">
+<h2 id="role-title" class="section-title-gold"></h2>
+    <div id="role-content" style="margin-top: 25px; color:#ccc;"></div>
+
+    <button class="btn-premium" onclick="logoutUser()" style="margin-top: 25px;">
+        Cerrar sesión
+    </button>
+</section>
+
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-column">
+            <img src="/images/Lujmotic_PNG.png" alt="LUJMOTIC Logo" class="footer-logo">
+            <p class="footer-tagline">CONFIANZA DIGITAL, ESTILO SIN LÍMITES</p>
+            <div class="social-links">
+                <a href="#"><span>FB</span></a>
+                <a href="#"><span>IG</span></a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h3>Explorar</h3>
+            <ul>
+                <li><a href="#seccion-hombre">Colección Hombre</a></li>
+                <li><a href="#seccion-mujer">Colección Mujer</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Ayuda</h3>
+            <ul>
+                <li><a href="#">Guía de Tallas</a></li>
+                <li><a href="#">Envíos y Devoluciones</a></li>
+                <li><a href="#">Preguntas Frecuentes</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Suscríbete</h3>
+            <p>Suscríbete para recibir ofertas exclusivas.</p>
+            <form class="footer-form">
+                <input type="email" placeholder="tu@email.com">
+                <button type="submit" class="btn-premium">Unirse</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 LUJMOTIC - Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+<!-- PANEL CARRITO -->
+<div id="cartPanel" class="cart-panel">
+    <h3>Tu carrito</h3>
+    <div id="cart-items"></div>
+    <p id="cart-total">Total: $0</p>
+    <button class="btn-premium" onclick="checkoutCart()" style="width:100%; margin-top:15px;">
+    Finalizar compra
+</button>
+
+<button class="btn-premium" onclick="clearCart()" style="width:100%; margin-top:10px;">
+    Vaciar carrito
+</button>
+<div id="checkout-msg" style="margin-top:15px; color:#d4af37; font-size:14px;"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
